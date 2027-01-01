@@ -34,6 +34,12 @@ I'm **proactive**, I take ownership, and I genuinely **enjoy a good challenge**.
   <img src="https://skillicons.dev/icons?i=py,js,ts,kotlin,cs,php,bash,html,css,sass&perline=10" alt="Languages" />
 </p>
 
+**Frameworks**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,fastapi&perline=10" alt="Frameworks" />
+</p>
+
 **Mobile, databases and tools**
 
 <p align="left">
